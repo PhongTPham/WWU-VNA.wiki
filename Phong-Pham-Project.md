@@ -14,8 +14,8 @@ This project has been in development for a few years now; being worked on by Dr.
 
 ### 2019 VNA Schematic
 
-https://wallawallauniversity-my.sharepoint.com/:i:/g/personal/phong_pham_wallawalla_edu/EbJ_PwqTrX9EuCa_Ai-iMegBIXmYkVPl1JvUrpNSp0PhFw?e=0SzxPh
+
 
 ### 2019 VNA PCB
 
-https://wallawallauniversity-my.sharepoint.com/:i:/g/personal/phong_pham_wallawalla_edu/ETJsyfRRre5OiXc8tl9pifYB7jcgs6CWiRUv9rokQ0ncHA?e=OcApKQ
+
