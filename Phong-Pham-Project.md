@@ -18,5 +18,5 @@ This project has been in development for a few years now; being worked on by Dr.
 
 ### 2019 VNA PCB
 
-![pcbVNA](PCBVNA.png)
+![pcbVNA](pcbVNA.png)
 
