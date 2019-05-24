@@ -11,4 +11,4 @@ I need to set the pins P5.4 and P5.5 for the reference channel and P5.1 and P5.2
 
 Improvements
 
-Still a WIP.
+My ADC files are separate and could work concurrently. But I could merge them together to have one single file instead so it's more clean and uniform as code.
