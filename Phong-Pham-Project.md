@@ -14,7 +14,7 @@ This project has been in development for a few years now; being worked on by Dr.
 
 ### 2019 VNA Schematic
 
-
+![asdjfk](SchematicVNA.png)
 
 ### 2019 VNA PCB
 
