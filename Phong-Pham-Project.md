@@ -18,7 +18,7 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ### 2018 VNA PCB
 
-![PCB2018](schematic2018.png)
+![PCB2018](pcb2018.png)
 
 ### 2019 VNA Schematic
 
