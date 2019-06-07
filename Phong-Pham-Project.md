@@ -1,6 +1,6 @@
 
 
-### Abstract
+## Abstract
 
 Vector Network Analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project.
 
@@ -18,6 +18,8 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ### Conclusion
 
+# KIDCAD 
+
 ### 2018 VNA Schematic
 
 ![sch2018](2018_VNA_SCH.png)
@@ -33,6 +35,8 @@ My design was built off of the previous years v0.5 design with the idea to use a
 ### 2019 VNA PCB
 
 ![pcbVNA](pcbVNA.png)
+
+# Results
 
 ## Frequency Sweep
 
