@@ -31,8 +31,8 @@ My design was built off of the previous years v0.5 design with the idea to use a
 Smith Chart Results for loads closed, open, and Z0
 
 Load Closed
-![](/home/phong.pham/Desktop/WWU-VNA.wiki/Smith_Load_Closed.png)
+![Smith LC](Smith_Load_Closed.png)
 Load Open
-![](/home/phong.pham/Desktop/WWU-VNA.wiki/Smith_Load_Open.png)
+![Smith LO](Smith_Load_Open.png)
 Load Z0
-![](/home/phong.pham/Desktop/WWU-VNA.wiki/Smith_Load_Z0.png)
+![Smith LZ](Smith_Load_Z0.png)
