@@ -43,7 +43,7 @@ Reference
 
 ![v0.6FreqORef](v0.6LoadOpenRef.png)
 
-#Smith Chart Results for loads closed, open, and Z0
+# Smith Chart Results for loads closed, open, and Z0
 
 Load Closed
 
