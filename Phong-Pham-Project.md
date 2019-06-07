@@ -28,6 +28,18 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ![pcbVNA](pcbVNA.png)
 
+Frequency Sweep
+
+V0.5 Frequency w/ Load Z0
+
+![v0.5FreqL](v0.5Freq.png)
+
+V0.6 Freq w/ Load Open
+
+![v0.6FreqOMeas](v0.6LoadOpenMeas.png)
+
+![v0.6FreqORef](v0.6LoadOpenRef.png)
+
 Smith Chart Results for loads closed, open, and Z0
 
 Load Closed
