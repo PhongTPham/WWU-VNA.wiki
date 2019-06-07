@@ -10,11 +10,23 @@ This project has been in development for a few years now; being worked on by Dr.
 
 ### Design
 
-My design was built off of the previous years v0.5 design with the idea to use an additional out-port via jumper, op-amp buffers and the MSP432s own differential mode. This is intended to solve the balun problem that caused an issue extending to low frequencies. 
+My design was built off of the previous years v0.5 design with the idea changes to use an additional out-port of the oscillator via jumper so that there are dedicated outputs for the DUT and reference signal so that you're measuring Vs and not Vi, adding op-amp buffers to reduce the noise between the low pass filter and the ADC, and using MSP432s own differential mode to solve the balun problem that caused an issue extending to low frequencies. 
+
+The hardware changes included the previously mentioned op-amp buffers to be placed right before the connection to the MSP432 and after the LPFs. To implement a change for differential mode that meant converting the singled ended LPFs of v0.5 to differential LPFs while also adding a transformer as a converter in between the NL7WB66 switches and LPFs to convert from single ended to differential. A jumper was added to connect CLK1 and the ref_in wiring for the dedicated outputs. Voltage dividers were added to the transformers as well. 
+
+Software changes were mostly just editing the Energia code from v0.5. Researching the differential mode for the MSP432 I found example code, adc14_single_differential_2s_compliment,  that uses the ADC14 module mode in differential mode that I used as reference to edit my ADC14vna file. This included adding a function that converts the ADC result (14-bit) to a float with respect to a 3.3v reference, some code to switch the  data mode to 2's Complement mode, and some edits to modify the GPIO and ADC configurations for pins P5.0, P5.1, P5.4 and P5.5 so that differential port pairs of A0 and A1, and A4 and A5 were ready for use. 
 
 ### Initial Hardware Troubleshooting
 
+When we first got the parts shipped in we were actually lacking parts. We only had three transformers when Tanek and I both needed 2 each. This meant we only actually had enough to build one design. We ended up choosing my design and built it. My PCB design had a problem where I had forgotten to check all of our available inductors and found out we did not have 50mH inductors for my design. I ran a test on LTSpice with 100mH inductors and the outputs did not look substantially changed so I went ahead and used the 100mH inductors. 
+
+I also ran into an issue I made where I accidentally bridged the pins on my oscillator and when trying to fix the bridging I burned a hole into my PCB and warped the tracing. This meant I had to restart my entire PCB because it made all the traces unusable. This set me back because of the time taken for both PCBs. 
+
 ### Initial Software Configuration
+
+The most difficult part about this design was looking back on all the code used for the v0.5 board. The actual changes weren't too difficult but because I didn't build this code myself I didn't know what ADC memory was configured and what every function was actually used. This meant looking back often to see what was already established and what I could change while following the precedent. 
+
+I also had to make a small edit to wwu_vna.ino to account for the CLK1 output. 
 
 ### Conclusion
 
