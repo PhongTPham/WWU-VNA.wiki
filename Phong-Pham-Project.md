@@ -28,15 +28,18 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ![pcbVNA](pcbVNA.png)
 
-Frequency Sweep
+### Frequency Sweep
 
-V0.5 Frequency w/ Load Z0
+## V0.5 Frequency w/ Load Z0
 
 ![v0.5FreqL](v0.5Freq.png)
 
-V0.6 Freq w/ Load Open
+## V0.6 Freq w/ Load Open
+Measured
 
 ![v0.6FreqOMeas](v0.6LoadOpenMeas.png)
+
+Reference
 
 ![v0.6FreqORef](v0.6LoadOpenRef.png)
 
