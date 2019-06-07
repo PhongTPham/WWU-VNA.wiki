@@ -7,7 +7,9 @@ The code for my 2019 Vector Network Analyzer (VNA) design will be primarily pigg
 
 Finding the TI libraries wasn't too difficult and I just had to change my ADC14singleDifferential2sCompliment.c into .cpp and .h files. Then I had to change the names of functions so that they wouldn't conflict with an existing ADC14VNA file. I did this to test out that functions for the differential mode ran with existing code. After this I took functions and variables in the differential files and moved them to the ADC14VNA.cpp file and .h file where appropriate to set up the MSP432's differential mode.
 
-I also set up the MSP432 pins P5.4 and P5.5 for (A0 and A1) the reference channel and P5.1 and P5.2 (A3 and A4) for test channel to accommodate for the differential mode on my differential MSP432 design.
+I changed the configuration the MSP432 pins P5.4 and P5.5 for (A0 and A1) the reference channel and P5.1 and P5.2 (A3 and A4) for test channel for GPIO to accommodate for the differential mode on my differential MSP432 design.
+
+Code was changed to configure the multi sequence mode from non differential ADC inputs of A4 and A6 to differential inputs ADC inputs of A0 and A4 that paired them up with A1 and A5 respectively for differential pin pairs.
 
 ## Improvements
 
