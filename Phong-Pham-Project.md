@@ -18,7 +18,7 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ### 2018 VNA PCB
 
-![PCB2018](schematic2018.png)
+![PCB2018](pcb2018.png)
 
 ### 2019 VNA Schematic
 
@@ -28,3 +28,16 @@ My design was built off of the previous years v0.5 design with the idea to use a
 
 ![pcbVNA](pcbVNA.png)
 
+Smith Chart Results for loads closed, open, and Z0
+
+Load Closed
+
+![Smith LC](Smith_Load_Closed.png)
+
+Load Open
+
+![Smith LO](Smith_Load_Open.png)
+
+Load Z0
+
+![Smith LZ](Smith_Load_Z0.png)
