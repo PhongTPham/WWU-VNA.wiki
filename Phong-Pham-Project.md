@@ -1,5 +1,4 @@
 
-
 ## Abstract
 
 Vector Network Analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project.
@@ -56,25 +55,63 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 
 ![v0.5FreqL](v0.5Freq.png)
 
-### V0.6 Freq w/ Load Open
-Measured
 
-![v0.6FreqOMeas](v0.6LoadOpenMeas.png)
 
-Reference
+## V0.6 Freq Sweeps with min frequency 25k, max frequency 60k, amount 100 parameters
 
-![v0.6FreqORef](v0.6LoadOpenRef.png)
+### Load Open
+
+![](Freq of Load Open (Good).png)
+
+### Load Closed
+
+![](Freq of Load Closed (Good).png)
+
+### Load Z0
+
+![](Freq of Load Z0 (Good).png)
+
+
+## Voltage Measurements 
+### At 25000 Zz
+
+### Load Open
+
+![](Open V 25000.png)
+
+### Load Closed
+
+![](Closed V 25000.png)
+
+### Load Z0
+
+![](Z0 V 25000.png)
+
+## At 60000 Hz
+
+### Load Open
+
+![](Open V 60000.png)
+
+#### Load Closed
+
+![](Closed V 60000.png)
+
+### Load Z0
+
+![](Z0 V 60000.png)
+
 
 ### Smith Chart Results for Loads Closed, Open, and Z0
 
 Load Closed
 
-![Smith LC](Smith_Load_Closed.png)
+![Smith LC](Smith Chart Open.png)
 
 Load Open
 
-![Smith LO](Smith_Load_Open.png)
+![Smith LO](Smith Chart Open.png)
 
 Load Z0
 
-![Smith LZ](Smith_Load_Z0.png)
+![Smith LZ](Smith Chart Load Z0.png)
