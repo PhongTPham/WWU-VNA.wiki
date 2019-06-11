@@ -62,13 +62,13 @@ We tested the v0.5 board on Energia and Octave to find the frequency sweeps, vol
 
 Legend for Frequency Plot
 
-Blue: reference
+Blue: measured real
 
-Red: measured
+Red: measured imaginary
 
-Yellow: reference
+Yellow: reference real
 
-Purple: measured
+Purple: reference imaginary
 
 ### V0.5 Frequency w/ Load Z0
 
