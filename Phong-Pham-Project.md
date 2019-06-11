@@ -25,9 +25,16 @@ I also ran into an issue I made where I accidentally bridged the pins on my osci
 
 The most difficult part about this design was looking back on all the code used for the v0.5 board. The actual changes weren't too difficult but because I didn't build this code myself I didn't know what ADC memory was configured and what every function was actually used. This meant looking back often to see what was already established and what I could change while following the precedent. 
 
-I also had to make a small edit to wwu_vna.ino to account for the CLK1 output. 
+I also had to make a small edit to wwu_vna.ino to account for the CLK1 output so that Energia/Codecomposer would actually read the output.
+
+### Testing
+
+We tested the v0.5 board on Energia and Octave to find the frequency sweeps, voltage measurements and Smith Chart plots. We however did not archive all of the data and as a result not all of it is available on the wiki to compare. We tested our v0.6 board with an open, closed and Z0 load at 25000 and 60000 Hz with an amount of 100 frequencies. We sweeped with these settings and tested voltages at 25000 and 60000 to find values on Energia. We used Octave to plot our frequency and voltages. These plots aren't what we wanted as they have jumps in magnitude and we're not sure why. We then used the octave code supplied from Dr Frohnes wiki to plot our Smith chart. The Smith chart however looks very off from how it's supposed to look when we originally used Dr.Frohne's v0.5 board. We think it might be because we never adjusted the Smith Chart code for our CLK1 extra output but we couldn't find where to edit for that.
 
 ### Conclusion
+
+Overall our design works but it's not optimal and satisfactory to what we wanted it look like. The code works fine and the VNA board doesn't have noticeable issues so it might just require some value tweaking for the PCB parts. The Smith chart code for my design will need to require further inspection to find why out it's not producing results that while might not be satisfactory should not look as wild. Next years class might be able to iron out the details because it doesn't require any editing on the code for Energia; the only changes I see are the aforementioned Smith chart code and some PCB value tweaks.
+
 
 ## KIDCAD 
 
