@@ -85,13 +85,13 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 
 ### Load Z0
 
-![](Z0 _V _25000.png)
+![](Z0_V_25000.png)
 
 ## At 60000 Hz
 
 ### Load Open
 
-![](Open_V _60000.png)
+![](Open_V_60000.png)
 
 #### Load Closed
 
