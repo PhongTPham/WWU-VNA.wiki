@@ -1,7 +1,7 @@
 
 ## Abstract
 
-Vector Network Analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project.
+Vector network analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project.
 
 ### Project Definition
 
@@ -29,7 +29,7 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output so
 
 ### Testing
 
-We tested the v0.5 board on Energia and Octave to find the frequency sweeps, voltage measurements and Smith Chart plots. We however did not archive all of the data and as a result not all of it is available on the wiki to compare. We tested our v0.6 board with an open, closed and Z0 load at 25000 and 60000 Hz with an amount of 100 frequencies. We sweeped with these settings and tested voltages at 25000 and 60000 to find values on Energia. We used Octave to plot our frequency and voltages. These plots aren't what we wanted as they have jumps in magnitude and we're not sure why. We then used the octave code supplied from Dr Frohnes wiki to plot our Smith chart. The Smith chart however looks very off from how it's supposed to look when we originally used Dr.Frohne's v0.5 board. We think it might be because we never adjusted the Smith Chart code for our CLK1 extra output but we couldn't find where to edit for that.
+We tested the v0.5 board on Energia and Octave to find the frequency sweeps, voltage measurements and Smith Chart plots. We however did not archive all of the data and as a result not all of it is available on the wiki to compare. We tested our v0.6 board with an open, closed and Z0 load at 25000 and 60000 Hz with an amount of 100 frequencies. We sweeped with these settings and tested voltages at 25000 and 60000 to find values on Energia. We used Octave to plot our frequency and voltages. These plots aren't what we wanted as they have jumps in magnitude and we're not sure why. We then used the octave code supplied from Dr Frohnes wiki to plot our Smith chart. The Smith chart however looks very off from how it's supposed to look when we originally used Dr.Frohne's v0.5 board. We think it might be because we never adjusted the Smith chart code for our CLK1 extra output but we couldn't find where to edit for that.
 
 ### Conclusion
 
