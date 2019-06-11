@@ -73,7 +73,7 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 
 
 ## Voltage Measurements 
-### At 25000 Zz
+### At 25000 Hz
 
 ### Load Open
 
