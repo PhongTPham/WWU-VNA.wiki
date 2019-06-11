@@ -102,16 +102,16 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 ![](Z0 V 60000.png)
 
 
-### Smith Chart Results for Loads Closed, Open, and Z0
+## Smith Chart Results for Loads Closed, Open, and Z0
 
-Load Closed
+## Load Closed
 
 ![Smith LC](Smith Chart Open.png)
 
-Load Open
+## Load Open
 
 ![Smith LO](Smith Chart Open.png)
 
-Load Z0
+## Load Z0
 
 ![Smith LZ](Smith Chart Load Z0.png)
