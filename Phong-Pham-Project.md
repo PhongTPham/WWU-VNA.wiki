@@ -61,15 +61,15 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 
 ### Load Open
 
-![](Freq of Load Open (Good).png)
+![](Freq_of_Load_Open(Good).png)
 
 ### Load Closed
 
-![](Freq of Load Closed (Good).png)
+![](Freq_of_Load_Closed(Good).png)
 
 ### Load Z0
 
-![](Freq of Load Z0 (Good).png)
+![](Freq_of_Load_Z0(Good).png)
 
 
 ## Voltage Measurements 
@@ -77,41 +77,41 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output.
 
 ### Load Open
 
-![](Open V 25000.png)
+![](Open_V_25000.png)
 
 ### Load Closed
 
-![](Closed V 25000.png)
+![](Closed_V_25000.png)
 
 ### Load Z0
 
-![](Z0 V 25000.png)
+![](Z0 _V _25000.png)
 
 ## At 60000 Hz
 
 ### Load Open
 
-![](Open V 60000.png)
+![](Open_V _60000.png)
 
 #### Load Closed
 
-![](Closed V 60000.png)
+![](Closed_V_60000.png)
 
 ### Load Z0
 
-![](Z0 V 60000.png)
+![](Z0_V_60000.png)
 
 
 ## Smith Chart Results for Loads Closed, Open, and Z0
 
 ## Load Closed
 
-![Smith LC]('Smith Chart Open'.png)
+![Smith LC](Smith_Chart_Short.png)
 
 ## Load Open
 
-![Smith LO]("Smith Chart Open".png)
+![Smith LO](Smith_Chart_Open.png)
 
 ## Load Z0
 
-![Smith LZ]("Smith Chart Load Z0.png")
+![Smith LZ](Smith_Chart_Load_Z0.png)
