@@ -54,6 +54,12 @@ Overall our design works but it's not optimal and satisfactory to what we wanted
 
 ![pcbVNA](pcbVNA.png)
 
+## Physical VNA
+
+![](VNA.png)
+
+![](VNA2.png)
+
 ## Results
 
 ### Frequency Sweep
