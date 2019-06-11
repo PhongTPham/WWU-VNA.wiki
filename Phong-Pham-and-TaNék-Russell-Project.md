@@ -61,8 +61,11 @@ Overall our design works but it's not optimal and satisfactory to what we wanted
 Legend for Frequency Plot
 
 Blue: reference
+
 Red: measured
+
 Yellow: reference
+
 Purple: measured
 
 ### V0.5 Frequency w/ Load Z0
@@ -91,6 +94,7 @@ Purple: measured
 Legend for Voltage Plots
 
 Blue: Reference
+
 Red: Measured
  
 ### At 25000 Hz
