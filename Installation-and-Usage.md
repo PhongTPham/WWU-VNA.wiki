@@ -26,13 +26,13 @@ Choose a designation , open the terminal and git clone the repository
         - Under Build Settings->Miscellaneous->Miscellaneous C++ source specific flags add -fpermissive.
 
 ## Usage:
-   Click the hammer to build in CCS.
-   After successfully compiling, click on the debug command
-   Open CuteCom and type in commands for present in wwu_vna.ino
+*    Click the hammer to build in CCS.
+*    After successfully compiling, click on the debug command
+*    Open CuteCom and type in commands for present in wwu_vna.ino
 
-   To build in Energia, go to sketch and then upload.
-   Then click on on tools to open up serial monitor and then type in the commands present in wuu_vna.ino
-   with the respective parameters chosen at users discretion
+*    To build in Energia, go to sketch and then upload.
+*    Then click on on tools to open up serial monitor and then type in the commands present in wuu_vna.ino
+*    with the respective parameters chosen at users discretion
 
     wwu_vna.ino commands include:
 
