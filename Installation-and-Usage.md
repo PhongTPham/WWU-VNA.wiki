@@ -13,11 +13,13 @@ Choose a designation , open the terminal and git clone the repository
 *   Install Energia, and using Energia's Tools->Boards:->Boards Manager, add the MSP432P401P (red board)
 *   Energia uses the Arduino way of handling libraries, and CCS knows how to import things. You should
 *   create folders for your libraries, the ones for this design are:
-            adc14vna
-            constants
-	    DynamicCommandParser
-	    si5351
-            SignalProcessing
+
+*           adc14vna
+*           constants
+* 	    DynamicCommandParser
+* 	    si5351
+*           SignalProcessing
+
 *   You should then symbolically link these to the libraries present in the repositories library folders for Energia.
 *   Afterwards you should import Energia Sketch using File->Import...->Energia->Energia Sketch.
 	- Select MSP432P401R as the processor and install the correct board in board manager if needed (Energia)
@@ -37,7 +39,7 @@ Choose a designation , open the terminal and git clone the repository
 
 *    To build in Energia, go to sketch and then upload.
 *    Then click on on tools to open up serial monitor and then type in the commands present in wuu_vna.ino
-*    with the respective parameters chosen at users discretion
+     with the respective parameters chosen at users discretion
 
 
     wwu_vna.ino commands include:
