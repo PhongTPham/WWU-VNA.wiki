@@ -7,6 +7,10 @@ The hardware changes included the previously mentioned op-amp buffers to be plac
 
 Software changes were mostly just editing the Energia code from v0.5. Researching the differential mode for the MSP432 I found example code, adc14_single_differential_2s_compliment,  that uses the ADC14 module mode in differential mode that I used as reference to edit my ADC14vna file. This included adding a function that converts the ADC result (14-bit) to a float with respect to a 3.3v reference, some code to switch the  data mode to 2's Complement mode, and some edits to modify the GPIO and ADC configurations for pins P5.0, P5.1, P5.4 and P5.5 so that differential port pairs of A0 and A1, and A4 and A5 were ready for use. 
 
+## Software 
+
+All code for this design can be found [here.](https://github.com/PhongTPham/WWU-VNA/tree/Differential_VNA)
+
 ## KIDCAD 
 
 ### 2018 VNA Schematic
