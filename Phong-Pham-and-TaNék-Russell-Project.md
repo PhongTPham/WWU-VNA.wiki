@@ -9,7 +9,7 @@ This project has been in development for a few years now; being worked on by Dr.
 
 ### Design
 
-My design was built off of the previous years v0.5 design with the idea changes to use an additional out-port of the oscillator via jumper so that there are dedicated outputs for the DUT and reference signal so that you're measuring Vs and not Vi, adding op-amp buffers to reduce the noise between the low pass filter and the ADC, and using MSP432s own differential mode to solve the balun problem that caused an issue extending to low frequencies. 
+My design was built off of the previous years v0.5 design with the idea changes to use an additional out-port of the oscillator via jumper so that there are dedicated outputs for the DUT and reference signal so that you're measuring Vs and not Vi, adding op-amp buffers to reduce the noise between the low pass filter and the ADC, and using MSP432s own differential mode to solve the balun problem that caused an issue extending to low frequencies. The differential mode on the MSP432 should also give better results with an improvement of roughly 60db.
 
 The hardware changes included the previously mentioned op-amp buffers to be placed right before the connection to the MSP432 and after the LPFs. To implement a change for differential mode that meant converting the singled ended LPFs of v0.5 to differential LPFs while also adding a transformer as a converter in between the NL7WB66 switches and LPFs to convert from single ended to differential. A jumper was added to connect CLK1 and the ref_in wiring for the dedicated outputs. Voltage dividers were added to the transformers as well. 
 
