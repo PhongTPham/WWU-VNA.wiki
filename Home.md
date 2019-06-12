@@ -2,7 +2,9 @@ Welcome to the wiki for the v0.6 differential VNA.
 
 # Abstract
 
-Vector network analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project. This year, it was our turn to design and build an inexpensive workable VNA. For this design, the method of implementation was through a differential mode on the MSP432 that utilizes Energia and Octave code.
+Vector network analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, students have tried different methods to design and build their own version of a VNA. 
+
+This year, it was our turn to design and build an inexpensive workable VNA. For this design, the method of implementation was through a differential mode on the MSP432 that utilizes Energia and Octave code. This wiki contains all the work done that can be used as a foundation for anyone planning to use the differential mode on the MSP432 to create a VNA.
 
 # Directory
 
