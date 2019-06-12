@@ -1,8 +1,4 @@
 
-### Project Definition
-
-This project has been in development for a few years now; being worked on by Dr. Frohne's "ENGR 357" classes each spring quarter. The project goal was to design, improve, and calibrate a "Vector Network Analyzer", VNA, device. The previous classes from years before had come far with their designs with each year improving the previous. Now, picking up where the previous year left off, testing needs to be done to determine how the VNA can be improved to be an accurate and reliable device as its purpose is a precision measurement tool.
-
 ### Design
 
 My design was built off of the previous years v0.5 design with the idea changes to use an additional out-port of the oscillator via jumper so that there are dedicated outputs for the DUT and reference signal so that you're measuring Vs and not Vi, adding op-amp buffers to reduce the noise between the low pass filter and the ADC, and using MSP432s own differential mode to solve the balun problem that caused an issue extending to low frequencies. The differential mode on the MSP432 should also give better results with an improvement of roughly 60db.
