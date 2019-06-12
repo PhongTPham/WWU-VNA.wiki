@@ -4,12 +4,12 @@ Welcome to the wiki for the v0.6 differential VNA.
 
 Vector network analyzers are used to test component specifications and verify design simulations to make sure systems and their components work properly together. These devices are very useful during while designing circuits that have various components that must interact with each other. However, vector network analyzers are very expensive; in the thousands of dollars range. Dr. Frohne wanted to design and build a vector network analyzer that would provide accurate results while being affordable. For the past few years, he has been trying to improve his VNA design by assigning the VNA as a class project. This year, it was our turn to design and build an inexpensive workable VNA. For this design, the method of implementation was through a differential mode on the MSP432 that utilizes Energia and Octave code.
 
-[### Installation and Usage](https://github.com/PhongTPham/WWU-VNA/wiki/Installation-and-Usage)
+[Installation and Usage](https://github.com/PhongTPham/WWU-VNA/wiki/Installation-and-Usage)
 
-[### Project Overview](https://github.com/PhongTPham/WWU-VNA/wiki/Phong-Pham-and-TaN%C3%A9k-Russell-Project)
+[Project Overview](https://github.com/PhongTPham/WWU-VNA/wiki/Phong-Pham-and-TaN%C3%A9k-Russell-Project)
 
-[### Problems and Solutions for the Future](https://github.com/PhongTPham/WWU-VNA/wiki/Problems-and-Solutions-for-the-Future)
+[Problems and Solutions for the Future](https://github.com/PhongTPham/WWU-VNA/wiki/Problems-and-Solutions-for-the-Future)
 
-[### Testing Results](https://github.com/PhongTPham/WWU-VNA/wiki/v0.6-Differential-VNA-Testing-Results)
+[Testing Results](https://github.com/PhongTPham/WWU-VNA/wiki/v0.6-Differential-VNA-Testing-Results)
 
-[### Documentation](https://github.com/PhongTPham/WWU-VNA/wiki/VNA-Documentation)
+[Documentation](https://github.com/PhongTPham/WWU-VNA/wiki/VNA-Documentation)
