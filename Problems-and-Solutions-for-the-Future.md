@@ -14,6 +14,14 @@ I also had to make a small edit to wwu_vna.ino to account for the CLK1 output so
 
 I wasn't able to get the Octave code running for the Smithchart code and had to use TaNek's linux account to get it to run. The code said Serial wasn't yet implemented in Octave even though I had installed the Octave package that included that. This wasn't an issue TaNek ran into so we're not sure why this happened. 
 
-## Improvements
+The voltage measurements from our design had a voltage spike to an extremely high number every time it hit 0. I speculate this is because with differential mode it takes a difference between the positive and negative channels and something in the code to compute this isn't taking into account the value might go below zero which is why the value being outputted is so high. A look into the wwu_vna.ino code, the MSP432 user manual and the voltageMeasurement function could fix this. 
 
-Overall our design mostly works but it's not optimal and satisfactory to what we wanted it look like. The code for the VNA itself works fine and the VNA board doesn't have noticeable issues so it might just require some value tweaking for the PCB parts. However the Smith chart code for my design will need to require further inspection to find why out it's not producing results we were aiming for. Next years class might be able to iron out the details because it doesn't require any editing on the code for Energia; the only changes I see are the aforementioned Smith chart code, choosing a correct pair of differential pin pars from the start and some PCB value tweaks.
+## Improvements and Possible Solutions
+
+* Proof checking for the available parts for your design and ordering otherwise
+
+* Choosing the correct differential pin pairings
+
+* Looking into the voltageMeasurement function by using the MSP432 user guide
+
+* Examining the Smith Chart octave code and seeing why it's outputting the way it does
