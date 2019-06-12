@@ -13,7 +13,7 @@ Choose a designation , open the terminal and git clone the repository
 *   You need the MSP432 Red board library version 5.23.1 or later or you will have build errors.
 *   Install Energia, and using Energia's Tools->Boards:->Boards Manager, add the MSP432P401P (red board)
 *   Energia uses the Arduino way of handling libraries, and CCS knows how to import things. You should
-*   create folders for your libraries, the ones for this design are:
+*   Create folders for your libraries, the ones for this design are:
 
            adc14vna
 
@@ -57,4 +57,5 @@ Choose a designation , open the terminal and git clone the repository
 
     Returns the dft around 155 HZ with a bin of about 10 HZ:  "^COMPUTE,Fs$"
 
-    To plot any of these Octave or Matlab can be used. 
+
+    To plot any of values from these functions Octave or Matlab can be used. 
