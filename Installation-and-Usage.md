@@ -57,5 +57,4 @@ Choose a designation , open the terminal and git clone the repository
 
     Returns the dft around 155 HZ with a bin of about 10 HZ:  "^COMPUTE,Fs$"
 
-
-    To plot any of values from these functions Octave or Matlab can be used. 
+To plot any of values from these functions Octave or Matlab can be used. 
