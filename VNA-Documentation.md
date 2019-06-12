@@ -19,9 +19,7 @@ There wasn't much issue with building the VNA except for the fact we did not hav
 
 ## Testing
 
-When testing the VNA board with Energia we noticed strange values from our frequency sweep and voltage measurements so I used an oscilloscope to probe the testing points. We found from this testing that there was nothing coming from CLK1 which lead us to found that we did not activate CLK1 from the oscillator function code in our WWWU_VNA.ino.
-Improvements
-
+When testing the VNA board with Energia we noticed strange values from our frequency sweep and voltage measurements so I used an oscilloscope to probe the testing points. We found from this testing that there was nothing coming from CLK1 which lead us to found that we did not activate CLK1 from the oscillator function code in our wwu_vna.ino. So I added a line of code on wwu_vna.ino to get the oscillator to run CLK1.
 
 ## Improvements
 
