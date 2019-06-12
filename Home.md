@@ -1,6 +1,6 @@
 Welcome to the wiki for the v0.6 differential VNA
 
-Directory
+### Directory
 
 [Installation and Usage](https://github.com/PhongTPham/WWU-VNA/wiki/Installation-and-Usage)
 
